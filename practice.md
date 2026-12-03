@@ -20,3 +20,11 @@
 | ZH | 中文 |
 | JA | 日语 |
 | FR | 法语 |
+
+## 模拟请求与响应
+
+请求：`{"text":"Hello","source_lang":"EN","target_lang":"ZH"}`
+
+响应：`{"data":"你好"}`
+
+以上为模拟数据。
